@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLASSX.TKJ_ONLY</title>
+  <style>
+    body {
+      background: url('https://files.catbox.moe/lg6zpm.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 40px;
+      letter-spacing: 2px;
+      color: #0077b6; /* biru laut */
+      text-shadow: 0 0 20px rgba(0, 119, 182, 0.8);
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px rgba(0,119,182,0.6), 0 0 20px rgba(0,119,182,0.6); }
+      to { text-shadow: 0 0 20px rgba(0,119,182,1), 0 0 30px rgba(0,119,182,1); }
+    }
+
+    .button-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      width: 80%;
+      max-width: 400px;
+    }
+
+    button {
+      background-color: rgba(173, 216, 230, 0.95);
+      color: #003366;
+      border: none;
+      padding: 15px 0;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    button:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .emoji {
+      font-size: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>𝐂𝐋𝐀𝐒𝐒𝐗.𝐓𝐊𝐉_𝐎𝐍𝐋𝐘</h1>
+
+  <div class="button-container">
+    <button onclick="window.location.href='jabatan.html'">
+      <span class="emoji">👔</span> Jabatan
+    </button>
+
+    <button onclick="window.location.href='mapel.html'">
+      <span class="emoji">📚</span> Mata Pelajaran
+    </button>
+
+    <button onclick="window.location.href='piket.html'">
+      <span class="emoji">🧹</span> Jadwal Piket
+    </button>
+
+    <button onclick="window.location.href='sosial.html'">
+      <span class="emoji">📱</span> Media Sosial
+    </button>
+  </div>
+</body>
+</html>
